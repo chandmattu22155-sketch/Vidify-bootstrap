@@ -1,0 +1,405 @@
+ <!DOCTYPE html>
+<html lang="en">
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Vidify-figma</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"rel="stylesheet"integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"crossorigin="anonymous"/>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=search" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link ref="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css/"/> 
+  </head>
+  <body>
+    <style>
+      body{
+        font-family:'Inter',sans-serif;
+        font-weight: 450;
+        font-size: 13px;
+        line-height: 20px;
+        letter-spacing: 0px;
+        margin: 0;
+        padding: 0;
+      }
+      aside a.sidebar-link{
+        color: black;
+        text-decoration: none;
+        transition: background-color 0.3s, color 0.3s;
+      }
+
+      aside a.sidebar-hover{
+        background-color: white;
+        color:black;
+      }
+      aside a.sidebar-link i{
+        transition: color 0.3s;
+
+      }
+       aside a.sidebar-link:hover i{
+        color:black;
+       }
+       .rounder-circle:hover{
+        background-color: aquamarine !important;
+       }
+    </style>
+   
+       <nav class="navbar navbar-dark bg-dark  py-2 w-100"> 
+  <div class="container-fluid  d-flex px-3  text-align-center justify-content-between">
+   <div class="d-flex align-items-center ps-3">
+      <img src="/images/logo12.png" alt="logo" style="height:28px;">
+      <h4 class="text-white ps-1 fw-bold my-2">shopify</h4>
+    </div> 
+<div class="d-flex" style="width:600px;">
+  <form class="flex-grow-1 d-flex align-items-center position-relative mx-4" role="search">
+    <i class="fa-solid fa-magnifying-glass position-absolute" style="left:25px; color:white font-size 18px;" ></i>
+    <input type="search"class="form-control ps-5 text-white "placeholder="Search"aria-label="Search"style="background-color:#30303; border-radius: 10px; height: 25px; font-size: 13px;">
+  </form>
+</div>
+         <div class="d-flex align-items-center gap-2">
+        <img src="/images/nav1.png"style="width: 36px; height:36px;background-color: #303030; border-radius: 10px; padding:9px">
+<img src="/images/nav2.png" style="height:36px; width: 36px; background-color: #303030; border-radius:10px; padding:9px" >
+</div>
+<div style="display: flex; background-color: #303030; gap:4px ;border-radius:15px;">
+  <h5 style="color: white; margin-top: 10px; margin-left: 10px;">Stellar Interiors</h5>
+  <img src="/images/image3.png" alt="#" class="img-fluid"
+  style="border-radius:10px; width:25px; height:25px; margin:10px;">
+  </div> 
+  </div>
+</nav>        
+  
+
+ <div class="container-fluid">
+  <div class="row">
+   <aside class="col-12 col-sm-3" style="min-height: 100vh;  background-color:#EBEBEB;">
+   <div class="d-flex flex-column h-100  justify-content-between">
+    <div class="p-4">
+      <ul class="list-unstlyled mb-4" style="padding-left:0; margin:0; list-style-type: none;">
+         <li class="fs-6 mb-4">
+           <a href="#" class="d-flex align-items-center gap-2 rounded sidebar-link">
+             <i class="fa-solid fa-house" style="height:20px;" ></i>Home 
+          </a>
+         </li>
+          <li class="fs-6 mb-4 ">
+          <a href="#" class="d-flex align-items-center  gap-2 rounded sidebar-link">
+          <i class="fa-solid fa-inbox"style="height: 20px;"></i> Orders
+          </a>
+         </li>
+          <li class="fs-6 mb-4">
+          <a href="#" class="d-flex align-items-center  gap-2 rounded sidebar-link">
+            <i class="fa-solid fa-tag" style="height: 20px;"></i> Products
+          </a>
+         </li>
+          <li class="fs-6 mb-4">
+          <a href="#" class="d-flex align-items-center  gap-2 rounded sidebar-link">
+            <img src="/images/4.png" alt="#" style="height: 20px;"> Customers
+          </a>
+         </li>
+          <li class="fs-6 mb-4 ">
+          <a href="#" class="d-flex align-items-center  gap-2 rounded sidebar-link">
+            <img src="/images/5.png" alt="#" style="height: 20px;"> Content
+          </a>
+         </li>
+          <li class="fs-6 mb-4 ">
+          <a href="#" class="d-flex align-items-center  gap-2 rounded sidebar-link">
+            <img src="/images/6.png" alt="#" style="height: 20px;"> Fianacs
+          </a>
+         </li>
+          <li class="fs-6 mb-4">
+          <a href="#" class="d-flex align-items-center  gap-2 rounded sidebar-link">
+            <img src="/images/7.png" alt="#" style="height: 20px;"> Analytics
+          </a>
+         </li>
+          <li class="fs-6 mb-4 ">
+          <a href="#" class="d-flex align-items-center  gap-2 rounded sidebar-link">
+            <img src="/images/8.png" alt="#" style="height: 20px;"> Markiting
+          </a>
+         </li>
+              <li class="fs-6 mb-4 ">
+          <a href="#" class="d-flex align-items-center  gap-2 rounded sidebar-link">
+            <img src="/images/9.png" alt="#" style="height: 20px;"> Discounts
+          </a>
+         </li>
+      </ul>
+<div class="mb-4">
+    <div class="d-flex justify-content-between align-items-center mb-3">
+      <h5 class="m-0" style="font-size: 16px;font-weight: 600; color:black">Sales Channel</h5>
+      <i class="fa-solid fa-arrow-right" style="color: black;"></i>
+    </div>
+     <ul class="list-unstlyled " style="padding-left:0; margin:0; color:black; list-style-type: none;">
+       <li class="fs-6 ">
+        <a href="#" class="d-flex align-items-center p-1 rounded sidebar-link gap-2">
+            <img src="/images/10.png" alt="#" style="height: 20px;"> Online Stores
+        </a>
+      </li>
+<li class="fs-6">
+  <a href="#" class="d-flex align-items-center p-1 rounded sidebar-link gap-2">
+    <img src="/images/11.png" alt="#" style="height:20px;">
+    Point of Sale
+  </a>
+</li>
+  <li class="fs-6">
+        <a href="#" class="d-flex align-items-center p-1  rounded sidebar-link gap-2">
+            <img src="/images/12.png" alt="#" style="height:20px;"> Shop
+        </a>
+      </li>
+    </ul> 
+  </div> 
+<div class="mb-4">
+    <div class="d-flex justify-content-between align-items-center mb-3">
+      <h6 class="m-0" style="font-size: 14px;font-weight: 700; color:black">Apps</h6>
+      <i class="fa-solid fa-arrow-right" style="color: black;"></i>
+    </div>
+    <ul class="list-unstlyled " style="padding-left:0; margin:0; color:black; list-style-type: none;">
+      <li class="fs-5 d-flex align-items-center mb-2"
+        style="background-color:white; border-radius:10px; padding:3px;">
+        <a href="#" class="d-flex align-items-center p-2 rounded sidebar-link  gap-2">
+            <img src="/images/13.png" alt="#" style="height: 20px;"> Vidify
+        </a>
+      </li>
+        
+       <li class="ps-3 " style="font-size: 13px; font-weight:400;">
+        <a href="#" class="d-flex align-items-center p-2  rounded sidebar-link">
+          Generate Video
+        </a>
+       </li>
+       
+        <li class="ps-3 " style="font-size: 13px; font-weight:400;">
+        <a href="#" class="d-flex align-items-center p-2 rounded sidebar-link">
+          Subscription plan
+        </a>
+       </li>
+       </ul>
+    </div>
+          </div>
+<div>
+  <ul class="list-unstyled">
+    <li class="fs-6 ">
+      <a href="#" class="d-flex align-items-center rounded sidebar-link gap-2  ">
+        <img src="/images/img14.png" alt="#" style="height: 15px;">
+        <span>Settings</span>
+      </a>
+    </li>
+  </ul>
+</div>  
+
+
+  </aside> 
+
+
+
+
+ <main class="col-12 col-sm-9  bg-light">
+  <div class=" p-4">
+    <div class="d-flex align-items-center mb-3">
+      <img src="/images/image4.png" class="img-fluid  me-2" alt="Vidify" style="height: 28px;">
+      <h2 class="pt-2" style="font-size: 20px; font-weight: 700; color:#103262;">
+        Vidify
+      </h2>
+    </div>
+    
+     <hr class=" border border-secondary opacity-25"> 
+  
+  <div class="mb-4"> 
+    <h3 style="font-size: 18px;font-weight: 600; margin-bottom:6px;">
+      Welcome to Vidify
+    </h3>
+    <p class="text-muted " style="margin:0 0 12px 0; font-size: 13px; font-weight: 400;">
+      Enhance your video creation with the power of AI
+    </p>
+
+    <div class="card  p-3 mb-4" style="border-radius: 10px;">
+      <div class="d-flex justify-content-between align-items-center">
+        <h5 class="d-flex align-items-center " style="font-size: 14px; font-weight: 600;">Video Generator
+          <img src="/images/20.png"  class="img-fluid ms-2" style="height: 15px;">
+        </h5>
+        <button class="btn btn-outline-secondary btn-sm" style="font-size: 13px; font-weight: 450;">
+          Upgrade your plane 
+        </button>
+      </div>
+      
+     <div class="mt-3" style="font-size: 13px;">
+      <small class="text-muted">Current Plan:</small>
+      <div style="font-weight: 500px;">Explorer - 2  AI videos/ Month</div>
+      <small class="text-muted">0 /2 Videos </small>
+     </div>
+      <progress class="w-100 mt-2" value="1.5" max="2" style="height: 8px; border-radius: 15px;"></progress>
+    </div>
+
+    <div class="card p-0  mb-4" style="border-radius: 10px;">
+      <div class=" row g-3 align-items-center">
+        <div class="col-md-4">
+           <img src="/images/main.png" class="img-fluid rounded"  alt="feature" >
+        </div>
+
+         <div class="col-md-8">
+          <div class="d-flex justify-content-between">
+            <h6 class="mb-1" style="font-size: 13px; font-weight:600; ">
+              Generate Stunning AI videos from Prodct images
+            </h6>
+             <img src="/images/21.png"  style="height:15px; margin-right: 20px;">
+          </div>
+             <p class="small" style=" font-size:13px;font-weight: 400; margin-top: 6px;">
+              Turn your product  images into scroll-stoping marketing videos in seconds. Just upload images; we'll add dynamic 
+              animations and effects for a high-converting result.
+             </p>
+             <button class="btn btn-outline-secondary btn-sm " style="font-size: 13px; font-weight:450;">
+              <img src="/images/22.png" height="15px;" class="me-1" alt="icon">
+              Generate AI video 
+             </button>
+         </div>
+      </div>
+    </div>
+
+
+    <div class="card p-3 mb-4" style="border-radius: 10px;">
+      <h5 style="font-size: 15px; font-weight: 600;"> Drive More Sales with Vidify AI Product Videos</h5>
+      <p class="small" style="font-family:13px ; font-weight:400px ;">
+          Transform product markiting & your brand presence with stunning videos.</p>
+
+      <div class="card p-3 mb-3 " style="border-radius: 8px;">
+        <div class="d-flex">
+            <div class="d-flex align-items-center"> 
+    <div class="d-flex justify-content-center align-items-center rounded-circle bg-success me-3"
+         style="width:50px; height:50px;">
+        <img src="/images/img23.png" 
+             style="width:20px;" alt="icon">
+    </div>
+</div>
+          <div class="flex-grow-1">
+          <h6 class="mb-1 fw-bold" style="font-size: 14px; font-weight: 600;">Documents</h6>
+          <p class="samll mb-0" style="font-size:13px; font-weight:400;">Read our step-by-step guidelines to explore and master every Vidify feature.
+          </p>
+        </div>
+        <div class="d-flex justify-content-center align-items-center  bg-light rounder-circle rounded-circle  hover-bg-dark " style="width:50px;">
+           <i class="fa-solid fa-arrow-right text-dark"></i>
+        </div>
+        </div>
+      </div> 
+
+   <div class="card p-3 mb-3 " style="border-radius: 8px;">
+        <div class="d-flex ">
+          <div class="d-flex align-items-center">
+          <div class="d-flex justify-content-center align-items-center rounded-circle bg-warning me-3"
+         style="width:50px; height:50px;">
+        <img src="/images/img24.png" 
+             style="width:20px;" alt="icon">
+    </div>
+          </div>
+
+
+          <div class="flex-grow-1">
+          <h6 class="ms-1 fw-bold" style="font-size: 14px; font-weight: 500;">Support</h6>
+          <p class="samll mb-0" style="font-size:13px; font-weight:400;">Our team is always ready to help reach  out anytime to solve any issue.
+          </p>
+        </div>
+        <div class="d-flex justify-content-center align-items-center  bg-light rounder-circle rounded-circle  hover-bg-dark " style="width:50px;">
+           <i class="fa-solid fa-arrow-right text-dark"></i>
+        </div>
+        </div>
+      </div>
+
+           <div class="card p-3 mb-3 " style="border-radius: 8px;">
+        <div class="d-flex"> 
+          <div class="d-flex align-items-center">
+          <div class="d-flex justify-content-center align-items-center rounded-circle bg-info me-3"
+         style="width:50px; height:50px;">
+        <img src="/images/img25.png" 
+             style="width:20px;" alt="icon">
+    </div>
+          </div>
+          <div class="flex-grow-1">
+          <h6 class="ms-1 fw-bold" style="font-size: 13px; font-weight: 500;">Vidify Walkthrough</h6>
+          <p class="samll mb-0" style="font-size:13px; font-weight:400;">Book a session with our experts and learn how to get the most out of Vidify.
+          </p>
+        </div>
+        <div class="d-flex justify-content-center align-items-center  bg-light rounder-circle rounded-circle  hover-bg-dark " style="width:50px;">
+           <i class="fa-solid fa-arrow-right text-dark"></i>
+        </div>
+        </div>
+      </div>
+    </div>
+   
+    <div class="card p-0 mb-4" style="border-radius: 8px;">
+      <div class=" row g-3 align-items-center ">
+        <div class="col-md-4">
+           <img src="/images/main2.png" class="img-fluid rounded" alt="feature">
+        </div>
+         <div class="col-md-8">
+          <div class="d-flex justify-content-between">
+            <h6 class="mb-1" style="font-size: 14px; font-weight: 600; ">
+              Want to schedule a call?
+            </h6>
+             <img src="/images/21.png"  style="height:15px; margin-right: 20px;">
+          </div>
+             <p class="small " style=" font-size: 13px;font-weight: 400;">
+              We have marketing experts ready to help bulid your video marketing strategy and guide you in 
+              scaling your store with video.Want to book one-to-one session? It's   FREE
+             </p>
+             
+              <button class="btn btn-outline-secondary btn-sm " style="font-size: 13px; font-weight:500;">
+  <img src="/images/call.png" height="20px" class="me-1" alt="icon">
+  Talk to Vidify Expert
+</button> 
+
+         </div>
+      </div>
+    </div>
+        
+        <div class="card p-3 mb-4" style="border-radius: 10px;">
+  <div class="d-flex justify-content-between">
+    <h6 class="mb-2" style="font-size: 14px; font-weight: 600;">Other apps from Storeware</h6>
+    <i class="fa-solid fa-ellipsis"></i>
+  </div>
+
+  <div class="row g-3">
+    <div class="col-md-4">
+      <img src="/images/main3.png" class="img-fluid rounded  h-75 w-100" alt="other-app">
+    </div>
+
+    <div class="col-md-8">
+      <h6 class="fw-bold " style="font-size: 14px; font-weight: 600;">
+        BetterDocs for Shopify - Advanced Knowledge Base App
+      </h6>
+
+      <p class="small " style="font-size: 13px; font-weight: 400;">
+        Boost customer satisfaction with an efficient AI-enhanced knowledge base & FAQ system. Build smart
+        documentation and reduce support load effortlessly.
+      </p>
+
+      <ul class="small" style="padding-left: 1rem;">
+        <li style="font-size: 13px; font-weight: 400;">Create docs & FAQs with Magic AI AutoWrite</li>
+        <li style="font-size: 13px; font-weight: 400;">Enable Live Chat & Instant Answers</li>
+        <li style="font-size: 13px; font-weight: 400;">Customize with intuitive design</li>
+        <li style="font-size: 13px; font-weight: 400;">Track performance with analytics</li>
+      </ul>
+        <button class="btn btn-outline-secondary btn-sm" style="font-size: 13px; font-weight: 500; ">
+              Get Started
+             </button>
+    </div>
+  </div>
+    <nav class="mt-3">
+      <ul class="pagination pagination-sm justify-content-end mb-0 ">
+         <li class="page-item disabled"><span class="page-link">&laquo;</span></li>
+         <li class="page-item"><span class="page-link">&raquo;</span></li>
+      </ul>
+        </nav>
+    </div> 
+    </div>  
+
+ <footer class="d-flex justify-content-between align-items-center px-5 mb-5 " style="margin-top: 16px;">
+   <img src="/images/end.png" class="img-fluid" style="height:32px;">
+   <P class="mb-0 small text-muted" style="font-size: 13px; font-weight: 400;">Copyright &copy; 2025
+    |Storeware |version 12.0.0</P>
+ </footer>
+
+</div>
+</main>
+  </div>
+</div> 
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
